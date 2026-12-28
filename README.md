@@ -1,4 +1,4 @@
-# Hi, I'm Vedant 👋
+# Hi, I'm Vedant 
 
 I build practical software projects around **AI automation, data analytics and interactive web applications**.
 
